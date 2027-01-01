@@ -257,39 +257,6 @@ To bridge the gap between Renewable Energy business operations and data-driven d
 
 -----------------------------------------
 
-## 🚀 Featured Projects
-
-### 1. Production Analytics
-Solar production performance, operational KPIs, rejection analysis and capacity utilization.
-
-**Tools:** Power BI, Excel, SQL
-
-### 2. Sales Analytics
-Sales performance, revenue growth, regional analysis, product performance and sales KPIs.
-
-**Tools:** Power BI, Excel, SQL
-
-### 3. Finance Analytics
-Revenue, profitability, working capital, financial KPIs and budget vs actual analysis.
-
-**Tools:** Power BI, Excel, SQL
-
-### 4. Executive CEO Analytics
-Integrated business performance and executive-level decision support across departments.
-
-**Tools:** Power BI, DAX, Excel
-
-### 5. Python Analytics Development
-Data cleaning, EDA, financial analysis, sales analysis, visualization and automation.
-
-**Tools:** Python, Pandas, NumPy
-
-[Explore My Complete Portfolio](https://github.com/vekariyasahil/renewable-energy-data-analytics-portfolio)
-
-## 🎯 Career Objective
-
-To build a career as a Data Analyst / Solar Finance Analyst by combining Renewable Energy industry knowledge with analytical and technical skills.
-
 ## 🤝 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/sahil-vekariya-9674ab206/
