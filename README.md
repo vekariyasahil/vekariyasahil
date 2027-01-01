@@ -3,7 +3,33 @@
   <img src="assets/profile-banner.png" alt="Sahil Vekariya - Renewable Energy Data Analytics" width="100%">
 </div>
 
+
+
 <div align="center">
+
+## 🌱 EXPLORE MY RENEWABLE ENERGY PROJECTS
+
+<a href="https://github.com/vekariyasahil/renewable-energy-data-analytics-portfolio/tree/main/Production">
+  <img src="https://img.shields.io/badge/⚙️_PRODUCTION_ANALYTICS-1769FF?style=for-the-badge" width="250" height="55" alt="Production Analytics"/>
+</a>
+&nbsp;
+<a href="https://github.com/vekariyasahil/renewable-energy-data-analytics-portfolio/tree/main/Sales">
+  <img src="https://img.shields.io/badge/📈_SALES_ANALYTICS-16A34A?style=for-the-badge" width="220" height="55" alt="Sales Analytics"/>
+</a>
+&nbsp;
+<a href="https://github.com/vekariyasahil/renewable-energy-data-analytics-portfolio/tree/main/Finance">
+  <img src="https://img.shields.io/badge/💰_FINANCE_ANALYTICS-F59E0B?style=for-the-badge" width="230" height="55" alt="Finance Analytics"/>
+</a>
+&nbsp;
+<a href="https://github.com/vekariyasahil/renewable-energy-data-analytics-portfolio/tree/main/Executive_CEO">
+  <img src="https://img.shields.io/badge/👔_EXECUTIVE_CEO_DASHBOARD-9333EA?style=for-the-badge" width="280" height="55" alt="Executive CEO Dashboard"/>
+</a>
+
+</div>
+
+
+
+
 
 # SAHIL VEKARIYA
 
@@ -15,8 +41,7 @@
 
 </div>
 
----
-
+----
 ## 👨‍💻 About Me
 
 I am a Renewable Energy professional transitioning into Data Analytics, with practical experience in the Solar Industry and customer-facing business operations.
