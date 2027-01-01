@@ -94,3 +94,24 @@ To build a career as a Data Analyst / Solar Finance Analyst by combining Renewab
 **Turning Renewable Energy Data into Business Insights.**
 
 </div>
+
+---
+
+## 📊 Power BI Dashboard Portfolio
+
+### 1. Executive CEO Dashboard
+![CEO Dashboard](https://raw.githubusercontent.com/vekariyasahil/renewable-energy-data-analytics-portfolio/main/Power_BI/Screenshots/CEO.png)
+
+### 2. Production Analytics Dashboard
+![Production Dashboard](https://raw.githubusercontent.com/vekariyasahil/renewable-energy-data-analytics-portfolio/main/Power_BI/Screenshots/PRODUCTION.png)
+
+### 3. Sales Analytics Dashboard
+![Sales Dashboard](https://raw.githubusercontent.com/vekariyasahil/renewable-energy-data-analytics-portfolio/main/Power_BI/Screenshots/SALES.png)
+
+### 4. Finance Analytics Dashboard
+![Finance Dashboard](https://raw.githubusercontent.com/vekariyasahil/renewable-energy-data-analytics-portfolio/main/Power_BI/Screenshots/FINANCE.png)
+
+### 5. Data Dictionary
+![Data Dictionary](https://raw.githubusercontent.com/vekariyasahil/renewable-energy-data-analytics-portfolio/main/Power_BI/Screenshots/DATA%20DICTIONARY.png)
+
+
