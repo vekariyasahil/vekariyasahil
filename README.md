@@ -1,5 +1,9 @@
 
 <div align="center">
+  <img src="assets/profile-banner.png" alt="Sahil Vekariya - Renewable Energy Data Analytics" width="100%">
+</div>
+
+<div align="center">
 
 # SAHIL VEKARIYA
 
