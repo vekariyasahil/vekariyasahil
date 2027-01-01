@@ -28,9 +28,6 @@
 </div>
 
 
-
-
-
 # SAHIL VEKARIYA
 
 ### DATA ANALYST | SOLAR FINANCE ANALYTICS
@@ -51,31 +48,62 @@ My focus is on transforming Production, Sales and Finance data into meaningful b
 I am building hands-on analytics projects using real-world Renewable Energy datasets.
 
 
-## 🛠️ Technical Skills & Technologies
 
-| Category | Technologies |
-|---|---|
-| Data Analysis | Microsoft Excel, Advanced Excel, SQL, Python |
-| Business Intelligence | Power BI, Tableau |
-| Python Programming | Python, Pandas, NumPy, Matplotlib, Seaborn |
-| Python Development | Jupyter Notebook, Google Colab, OpenPyXL |
-| Database Management | MySQL, SQL Queries, Joins, CTEs, Window Functions |
-| Data Cleaning | Pandas, NumPy, Excel, Power Query |
-| Data Visualization | Power BI Dashboards, Tableau Dashboards, Matplotlib, Seaborn |
-| Financial Analytics | Revenue Analysis, Profitability, Budget vs Actual, Financial KPIs |
-| Renewable Energy Analytics | Solar Production, Sales, Finance Analytics |
-| Version Control | Git, GitHub |
+## 🛠️ Technical Skills, Tools & Domain Expertise
 
-## 🤖 AI Tools & AI-Powered Analytics
+<div align="center">
 
-| Category | Tools & Skills |
-|---|---|
-| AI Assistants | ChatGPT, Claude, Microsoft Copilot |
-| AI Coding Assistance | GitHub Copilot, AI-assisted Python & SQL |
-| Prompt Engineering | Prompt Design, Prompt Optimization, Context-based Prompting |
-| AI-Powered Data Analysis | Data Exploration, Data Cleaning Assistance, Data Interpretation |
-| AI Productivity | Report Generation, Documentation, Code Debugging |
-| Business Intelligence with AI | AI-assisted Insights, Analytical Reporting, Decision Support |
+### 📊 DATA ANALYTICS & BUSINESS INTELLIGENCE
+
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+
+### 🤖 AI TOOLS & AI-POWERED ANALYTICS
+
+<img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/Microsoft_Copilot-258FFA?style=for-the-badge&logo=microsoftcopilot&logoColor=white"/>
+
+</div>
+
+### 📚 Technical Skills & Capabilities
+
+| Category | Skills & Technologies |
+|:---|:---|
+| **Microsoft Excel** | Advanced Excel, Formulas & Functions, XLOOKUP, INDEX-MATCH, Pivot Tables, Power Query, Data Cleaning, Data Validation |
+| **SQL & Database** | MySQL, SQL Queries, Joins, Subqueries, CTEs, Window Functions, Aggregations, Data Analysis |
+| **Power BI** | Power Query, Data Modeling, Star Schema, DAX, Measures, Calculated Columns, KPI Cards, Interactive Dashboards |
+| **Tableau** | Data Visualization, Calculated Fields, Filters, Parameters, Interactive Dashboards, Business Reporting |
+| **Python Programming** | Python, Pandas, NumPy, Matplotlib, Seaborn, Data Manipulation, Statistical Analysis |
+| **Python Development** | Jupyter Notebook, Google Colab, OpenPyXL, Python Scripts, Automation |
+| **Data Analytics** | Data Cleaning, EDA, Data Transformation, Trend Analysis, Variance Analysis, Business Insights |
+| **Financial Analytics** | Revenue Analysis, Profitability, Gross Margin, EBITDA, P&L Analysis, Budget vs Actual, Cash Flow, Working Capital, Financial KPIs |
+| **Sales Analytics** | Sales Performance, Revenue Growth, Sales Forecasting, Target Achievement, Conversion Rate, Product & Customer Profitability |
+| **AI-Powered Analytics** | ChatGPT, Claude, Microsoft Copilot, Prompt Engineering, AI-Assisted Data Analysis, Documentation, Code Assistance |
+| **Version Control** | Git, GitHub, Repository Management, README Documentation |
+
+### ☀️ SOLAR & RENEWABLE ENERGY DOMAIN EXPERTISE
+
+| Domain | Business Knowledge & Analytics |
+|:---|:---|
+| **Solar Production** | Production Performance, Capacity Utilization, Module Output, Rejection Rate, Quality Analysis, Production Cost |
+| **Solar Sales** | Lead Management, Sales Pipeline, Order Booking, Dispatch, Dealer Performance, ASP, Sales Conversion |
+| **Solar Finance** | Revenue, Cost Analysis, Gross Profit, EBITDA, Net Profit, Working Capital, Receivables, Payables |
+| **Procurement & Inventory** | Purchase Analysis, Material Cost, Supplier Performance, Inventory Valuation, Stock Movement |
+| **Business Performance** | Budget vs Actual, Forecasting, KPI Monitoring, Profitability Analysis, Management Reporting |
+| **Renewable Energy** | Solar Energy, Wind Energy, Green Energy, Renewable Energy Business Analytics |
+
+### 🎯 Analytics & Business Problem-Solving
+
+- Transforming raw and messy data into structured analytical datasets.
+- Developing interactive dashboards for business performance monitoring.
+- Identifying trends, financial risks, cost variations and profitability opportunities.
+- Supporting data-driven decisions across Production, Sales and Finance.
+- Converting Solar Industry business problems into measurable analytical insights.
+
 
 
 ## 🚀 Featured Projects
