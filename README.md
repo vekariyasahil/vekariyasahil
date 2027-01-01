@@ -104,7 +104,158 @@ I am building hands-on analytics projects using real-world Renewable Energy data
 - Supporting data-driven decisions across Production, Sales and Finance.
 - Converting Solar Industry business problems into measurable analytical insights.
 
+--------------------------
 
+
+---
+
+<div align="center">
+
+
+---
+
+<div align="center">
+
+# 💼 PROFESSIONAL EXPERIENCE
+
+<img src="https://img.shields.io/badge/SOLAR_&_RENEWABLE_ENERGY-INDUSTRY-087F5B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SALES_&_BUSINESS_DEVELOPMENT-EXPERIENCE-1565C0?style=for-the-badge"/>
+
+</div>
+
+### 🏢 Fourcell Energy Pvt. Ltd.
+
+**Area Sales Manager | Solar Energy**
+
+📅 **2024 – 2026**
+
+Worked in the Solar Energy sector, managing area-level sales activities, customer relationships and business development opportunities.
+
+**Key Responsibilities & Contributions**
+
+- Managed area-level sales activities and business development.
+- Generated and qualified potential leads through market research and customer outreach.
+- Developed B2B relationships with dealers, channel partners and business customers.
+- Identified customer requirements and recommended suitable solar solutions.
+- Conducted customer meetings, product presentations and commercial discussions.
+- Managed sales enquiries, follow-ups, negotiations and customer objections.
+- Worked on sales targets, pipeline development and conversion opportunities.
+- Monitored market competition, product pricing and customer feedback.
+- Coordinated with internal teams to support customer requirements and sales execution.
+
+**Core Skills**
+
+<img src="https://img.shields.io/badge/B2B_Sales-1565C0?style=flat-square"/>
+<img src="https://img.shields.io/badge/Lead_Generation-00897B?style=flat-square"/>
+<img src="https://img.shields.io/badge/Area_Sales_Management-7B1FA2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Negotiation-EF6C00?style=flat-square"/>
+<img src="https://img.shields.io/badge/Customer_Relationships-455A64?style=flat-square"/>
+
+---
+
+### 🏢 Pahal Renewable Energy LLP
+
+**Sales Manager | Renewable Energy**
+
+📅 **6 Months**
+
+Worked in Renewable Energy sales, gaining practical exposure to customer acquisition, sales coordination and business development.
+
+**Key Responsibilities & Contributions**
+
+- Handled customer enquiries and identified potential business opportunities.
+- Generated leads and maintained regular customer follow-ups.
+- Communicated solar and renewable energy solutions to prospective customers.
+- Conducted customer discussions and product presentations.
+- Supported B2B and customer relationship development.
+- Understood customer requirements, pricing concerns and market expectations.
+- Worked on lead conversion and sales opportunity management.
+- Coordinated with relevant teams to support the sales process.
+
+**Core Skills**
+
+<img src="https://img.shields.io/badge/Customer_Communication-1565C0?style=flat-square"/>
+<img src="https://img.shields.io/badge/Product_Presentation-00897B?style=flat-square"/>
+<img src="https://img.shields.io/badge/Sales_Follow_Up-7B1FA2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Client_Handling-EF6C00?style=flat-square"/>
+<img src="https://img.shields.io/badge/Business_Development-455A64?style=flat-square"/>
+
+---
+
+## 📈 SALES & PROFESSIONAL SKILLS
+
+| Skill Category | Skills |
+|---|---|
+| **Sales Management** | Area Sales Management, Sales Planning, Target Achievement, Pipeline Management |
+| **B2B & Business Development** | B2B Sales, Dealer Network Development, Channel Partner Management, Business Development |
+| **Lead Management** | Lead Generation, Lead Qualification, Lead Follow-up, Lead Conversion |
+| **Communication** | Verbal Communication, Business Communication, Active Listening, Customer Interaction |
+| **Presentation** | Product Presentation, Sales Pitching, Solution Presentation, Business Meetings |
+| **Customer Management** | Customer Relationship Management, Client Handling, Customer Need Analysis, Customer Retention |
+| **Negotiation** | Price Negotiation, Objection Handling, Commercial Discussions, Closing Techniques |
+| **Market Analysis** | Competitor Analysis, Market Research, Pricing Analysis, Customer Feedback |
+| **Sales Analytics** | Sales Performance, Revenue Tracking, Conversion Rate, Average Selling Price, Target vs Actual |
+
+---
+
+## ☀️ RENEWABLE ENERGY INDUSTRY KNOWLEDGE
+
+- Solar Energy Products & Solutions
+- Solar Industry Sales & Commercial Operations
+- Customer Requirements & Solution-Based Selling
+- Solar Market Competition & Pricing
+- Dealer and Channel Partner Business
+- Renewable Energy Business Development
+
+---
+
+
+
+### 🎯 Career Objective
+
+To build a career as a **Data Analyst / Solar Finance Analyst**, applying analytical and technical skills alongside practical Renewable Energy industry knowledge.
+
+My focus areas include:
+
+- Solar Production & Operational Analytics
+- Sales Performance & Revenue Analytics
+- Financial Performance & Profitability Analysis
+- Budget vs Actual and Variance Analysis
+- Working Capital & Cash Flow Analysis
+- Business Intelligence and Management Reporting
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/CAREER_GOAL-DATA_ANALYST-1565C0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FOCUS-SOLAR_FINANCE_ANALYTICS-0B8043?style=for-the-badge"/>
+
+</div>
+
+---
+
+## 🎓 EDUCATION
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/DEGREE-BACHELOR_OF_COMPUTER_APPLICATIONS-1565C0?style=for-the-badge"/>
+
+### Bachelor of Computer Applications (BCA)
+
+**Saurashtra University | Rajkot, Gujarat**
+
+🎓 Graduation Year: **2022**
+
+</div>
+
+---
+
+## 🌱 PROFESSIONAL VISION
+
+To bridge the gap between Renewable Energy business operations and data-driven decision-making.
+
+**Turning Solar Industry Experience into Analytical Business Value.**
+
+-----------------------------------------
 
 ## 🚀 Featured Projects
 
